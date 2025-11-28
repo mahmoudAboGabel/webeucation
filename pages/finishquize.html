@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاختبارات الشاملة: جغرافية العالم الطبيعية</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <style>
+        .quiz-container {
+            padding: 30px;
+            background-color: #f0f8ff; 
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .quiz-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-bottom: 3px solid #007BFF;
+        }
+
+        .quiz-section h3 {
+            color: #007BFF;
+            font-size: 1.6em;
+            margin-bottom: 20px;
+        }
+
+        /* تنسيق بطاقة السؤال */
+        .question-card {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-right: 5px solid #ffc107; 
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .question-card p {
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        /* تنسيق خيارات الإجابة */
+        .options-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .options-list li {
+            margin-bottom: 8px;
+        }
+        
+        .options-list label {
+            display: block;
+            background-color: #f8f8f8;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .options-list label:hover {
+            background-color: #e9ecef;
+        }
+        
+        /* رسائل التغذية الراجعة */
+        .feedback {
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: none; /* إخفاء مبدئياً */
+        }
+        
+        .correct {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        
+        .incorrect {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        
+        /* منطقة النتيجة النهائية */
+        #results {
+            margin-top: 40px;
+            padding: 25px;
+            background-color: #ffeeba;
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        #results button {
+            margin-top: 15px;
+        }
+        
+        /* تخصيص زر النتيجة (للتناسق مع الأزرار الأخرى) */
+        .submit-btn {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #1e7e34;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>الاختبارات الشاملة</h1>
+        <img src="Images/logo.jpeg" alt="Logo" class="logo"> 
+        <nav>
+            <ul>
+                <li><a href="index.html">الصفحة الرئيسية</a></li>
+                <li><a href="lessons.html">المحتوى التعليمي</a></li>
+                <li><a href="about.html">أعرف عنا</a></li>
+                <li><a href="connectus.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-section">
+        <h2>اختبار الدروس المجمّع (15 سؤال) 🏆</h2>
+        <p>اختر الإجابة الصحيحة لكل سؤال. ستحصل على تغذية راجعة فورية بعد كل محاولة.</p>
+        
+        <div class="quiz-container" id="quizForm">
+
+            <div class="quiz-section">
+                <h3>القسم الأول: جغرافية العالم (الموقع والمساحة) 🌍</h3>
+                
+                <div class="question-card">
+                    <p>1. ما هي النسبة التقريبية التي تمثلها اليابسة (القارات) من مساحة الكرة الأرضية الكلية؟</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q1" value="A"> 70.7%</label></li>
+                        <li><label><input type="radio" name="q1" value="B"> 50%</label></li>
+                        <li><label><input type="radio" name="q1" value="C"> 29.3%</label></li>
+                        <li><label><input type="radio" name="q1" value="D"> 62.9%</label></li>
+                    </ul>
+                    <div class="feedback" id="q1-feedback"></div>
+                </div>
+                
+                <div class="question-card">
+                    <p>2. المصطلح الجغرافي الذي يطلق على الدول التي تتكون من جزيرة أو أكثر هو:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q2" value="A"> الدول الساحلية</label></li>
+                        <li><label><input type="radio" name="q2" value="B"> الدول الجزرية</label></li>
+                        <li><label><input type="radio" name="q2" value="C"> الدول الحدودية</label></li>
+                        <li><label><input type="radio" name="q2" value="D"> دول المحيطات</label></li>
+                    </ul>
+                    <div class="feedback" id="q2-feedback"></div>
+                </div>
+
+                <div class="question-card">
+                    <p>3. الامتداد الفلكي لقارة أمريكا الشمالية من حيث دوائر العرض هو من:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q3" value="A"> 34° جنوباً حتى 37° شمالاً</label></li>
+                        <li><label><input type="radio" name="q3" value="B"> 7° شمالاً حتى 83° شمالاً</label></li>
+                        <li><label><input type="radio" name="q3" value="C"> 12° شمالاً حتى 56° جنوباً</label></li>
+                        <li><label><input type="radio" name="q3" value="D"> 36° شمالاً حتى 71° شمالاً</label></li>
+                    </ul>
+                    <div class="feedback" id="q3-feedback"></div>
+                </div>
+                
+                <div class="question-card">
+                    <p>4. الخاصية الجغرافية التي تتميز بها سواحل قارة أوروبا وساعدت على إنشاء الموانئ هي:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q4" value="A"> قلة الجزر والتعرج</label></li>
+                        <li><label><input type="radio" name="q4" value="B"> الاستقامة والارتفاع</label></li>
+                        <li><label><input type="radio" name="q4" value="C"> التعرج وكثرة الجزر</label></li>
+                        <li><label><input type="radio" name="q4" value="D"> الضيق والانخفاض</label></li>
+                    </ul>
+                    <div class="feedback" id="q4-feedback"></div>
+                </div>
+
+                <div class="question-card">
+                    <p>5. تنفصل قارة آسيا عن قارة أوروبا بواسطة:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q5" value="A"> جبال الألب</label></li>
+                        <li><label><input type="radio" name="q5" value="B"> جبال روكي</label></li>
+                        <li><label><input type="radio" name="q5" value="C"> جبال الأورال</label></li>
+                        <li><label><input type="radio" name="q5" value="D"> البحر المتوسط</label></li>
+                    </ul>
+                    <div class="feedback" id="q5-feedback"></div>
+                </div>
+            </div>
+
+            <div class="quiz-section">
+                <h3>القسم الثاني: تضاريس قارات العالم 🏔️</h3>
+                
+                <div class="question-card">
+                    <p>6. من أهم السلاسل الجبلية التي تقع في غرب قارة آسيا:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q6" value="A"> جبال الألب وجبال الأنديز</label></li>
+                        <li><label><input type="radio" name="q6" value="B"> جبال روكي وجبال الأبلاش</label></li>
+                        <li><label><input type="radio" name="q6" value="C"> جبال طوروس وجبال زاغروس</label></li>
+                        <li><label><input type="radio" name="q6" value="D"> جبال الهيمالايا والحاجز الكبير</label></li>
+                    </ul>
+                    <div class="feedback" id="q6-feedback"></div>
+                </div>
+                
+                <div class="question-card">
+                    <p>7. تتميز السهول الساحلية لقارة أمريكا الجنوبية على المحيط الهادي بأنها:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q7" value="A"> واسعة جداً</label></li>
+                        <li><label><input type="radio" name="q7" value="B"> ضيقة بسبب جبال الأنديز</label></li>
+                        <li><label><input type="radio" name="q7" value="C"> تتكون من مصبات نهر الأمازون</label></li>
+                        <li><label><input type="radio" name="q7" value="D"> تتكون من سهول فيضية</label></li>
+                    </ul>
+                    <div class="feedback" id="q7-feedback"></div>
+                </div>
+
+                <div class="question-card">
+                    <p>8. الهضبة التي تعرف باسم "سقف العالم" في قارة آسيا هي:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q8" value="A"> هضبة الدكن</label></li>
+                        <li><label><input type="radio" name="q8" value="B"> هضبة التبت</label></li>
+                        <li><label><input type="radio" name="q8" value="C"> هضبة الميزيتا</label></li>
+                        <li><label><input type="radio" name="q8" value="D"> هضبة البرازيل</label></li>
+                    </ul>
+                    <div class="feedback" id="q8-feedback"></div>
+                </div>
+                
+                <div class="question-card">
+                    <p>9. تتفق جبال روكي وجبال الأنديز في أنها تمتد في الجانب:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q9" value="A"> الشرقي من القارتين</label></li>
+                        <li><label><input type="radio" name="q9" value="B"> الشمالي من القارتين</label></li>
+                        <li><label><input type="radio" name="q9" value="C"> الغربي من القارتين (قرب المحيط الهادي)</label></li>
+                        <li><label><input type="radio" name="q9" value="D"> الوسطي من القارتين</label></li>
+                    </ul>
+                    <div class="feedback" id="q9-feedback"></div>
+                </div>
+
+                <div class="question-card">
+                    <p>10. الهضبة التي تشغل نصف مساحة قارة أستراليا (أوقيانوسيا) وتتميز بالاستواء هي:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q10" value="A"> هضبة الحاجز الكبير</label></li>
+                        <li><label><input type="radio" name="q10" value="B"> هضبة كانبرا</label></li>
+                        <li><label><input type="radio" name="q10" value="C"> الهضبة الغربية</label></li>
+                        <li><label><input type="radio" name="q10" value="D"> هضبة مري ودارلنج</label></li>
+                    </ul>
+                    <div class="feedback" id="q10-feedback"></div>
+                </div>
+            </div>
+
+            <div class="quiz-section">
+                <h3>القسم الثالث: الأقاليم المناخية والنبات الطبيعي 🌿</h3>
+                
+                <div class="question-card">
+                    <p>11. أي من العوامل التالية ليست من العوامل الرئيسية المؤثرة في مناخ العالم؟</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q11" value="A"> الموقع الفلكي</label></li>
+                        <li><label><input type="radio" name="q11" value="B"> التضاريس</label></li>
+                        <li><label><input type="radio" name="q11" value="C"> الموقع الجغرافي</label></li>
+                        <li><label><input type="radio" name="q11" value="D"> معدلات المواليد</label></li>
+                    </ul>
+                    <div class="feedback" id="q11-feedback"></div>
+                </div>
+                
+                <div class="question-card">
+                    <p>12. أهم أشجار الغابات الكثيفة المتشابكة في إقليم المناخ الاستوائي وشبه الاستوائي هي:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q12" value="A"> الزيتون والعنب</label></li>
+                        <li><label><input type="radio" name="q12" value="B"> الماهوجني والمطاط</label></li>
+                        <li><label><input type="radio" name="q12" value="C"> الصنوبر والشربين</label></li>
+                        <li><label><input type="radio" name="q12" value="D"> شجر الزان</label></li>
+                    </ul>
+                    <div class="feedback" id="q12-feedback"></div>
+                </div>
+
+                <div class="question-card">
+                    <p>13. يتميز إقليم مناخ البحر المتوسط عن إقليم مناخ شرق القارات "الصيني" في أن الأمطار تسقط في البحر المتوسط بشكل رئيسي في:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q13" value="A"> فصل الصيف فقط</label></li>
+                        <li><label><input type="radio" name="q13" value="B"> فصل الشتاء فقط</label></li>
+                        <li><label><input type="radio" name="q13" value="C"> طوال العام</label></li>
+                        <li><label><input type="radio" name="q13" value="D"> الخريف والربيع</label></li>
+                    </ul>
+                    <div class="feedback" id="q13-feedback"></div>
+                </div>
+                
+                <div class="question-card">
+                    <p>14. سُميت غابات إقليم غرب أوروبا باسم "الغابات النفضية" لأنها:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q14" value="A"> تنتج أوراقاً خضراء نادرة</label></li>
+                        <li><label><input type="radio" name="q14" value="B"> دائمة الخضرة ولا تتأثر بالبرودة</label></li>
+                        <li><label><input type="radio" name="q14" value="C"> تسقط أوراقها في فصل الشتاء</label></li>
+                        <li><label><input type="radio" name="q14" value="D"> تنفض ثمارها في فصل الصيف</label></li>
+                    </ul>
+                    <div class="feedback" id="q14-feedback"></div>
+                </div>
+
+                <div class="question-card">
+                    <p>15. النبات الطبيعي الذي ينمو سريعا في إقليم مناخ التندرا خلال فترة ذوبان الجليد هو:</p>
+                    <ul class="options-list">
+                        <li><label><input type="radio" name="q15" value="A"> أشجار الصنوبر</label></li>
+                        <li><label><input type="radio" name="q15" value="B"> حشائش السافانا</label></li>
+                        <li><label><input type="radio" name="q15" value="C"> الطحالب</label></li>
+                        <li><label><input type="radio" name="q15" value="D"> الزيتون</label></li>
+                    </ul>
+                    <div class="feedback" id="q15-feedback"></div>
+                </div>
+            </div>
+            
+            <div id="results">
+                <h3>لإنهاء الاختبار، اضغط على الزر أدناه:</h3>
+                <button class="submit-btn" onclick="calculateScore()">عرض النتيجة النهائية</button>
+                <p id="score-display" style="margin-top: 15px; font-size: 1.5em; color: #dc3545;"></p>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // مصفوفة الإجابات الصحيحة (الترتيب يطابق أرقام الأسئلة من 1 إلى 15)
+        const correctAnswers = {
+            q1: 'C', q2: 'B', q3: 'B', q4: 'C', q5: 'C', 
+            q6: 'C', q7: 'B', q8: 'B', q9: 'C', q10: 'C', 
+            q11: 'D', q12: 'B', q13: 'B', q14: 'C', q15: 'C'
+        };
+
+        // دالة التحقق من الإجابة الفردية (تستدعى عند اختيار أي خيار)
+        function checkAnswer(questionName) {
+            const selectedOption = document.querySelector(`input[name="${questionName}"]:checked`);
+            const feedbackDiv = document.getElementById(`${questionName}-feedback`);
+            
+            // إعادة تعيين الحالة
+            feedbackDiv.style.display = 'none';
+            feedbackDiv.className = 'feedback';
+
+            if (!selectedOption) return; // لا تفعل شيئاً إذا لم يتم الاختيار
+
+            const isCorrect = selectedOption.value === correctAnswers[questionName];
+
+            feedbackDiv.style.display = 'block';
+
+            if (isCorrect) {
+                feedbackDiv.classList.add('correct');
+                feedbackDiv.innerHTML = '🎉 **إجابة صحيحة! أحسنت.**';
+            } else {
+                feedbackDiv.classList.add('incorrect');
+                // عرض الإجابة الصحيحة إذا كانت إجابته خاطئة
+                const correctValue = correctAnswers[questionName];
+                const correctLabel = document.querySelector(`input[name="${questionName}"][value="${correctValue}"]`).parentElement.textContent;
+                feedbackDiv.innerHTML = `❌ **إجابة خاطئة.** الإجابة الصحيحة هي: ${correctLabel}`;
+            }
+        }
+
+        // إرفاق دالة checkAnswer لكل زر راديو لتفعيل التغذية الراجعة الفورية
+        document.querySelectorAll('input[type="radio"]').forEach(radio => {
+            radio.addEventListener('change', (event) => {
+                checkAnswer(event.target.name);
+            });
+        });
+
+
+        // دالة حساب النتيجة النهائية
+        function calculateScore() {
+            let score = 0;
+            const totalQuestions = Object.keys(correctAnswers).length;
+
+            for (let i = 1; i <= totalQuestions; i++) {
+                const questionName = `q${i}`;
+                const selectedOption = document.querySelector(`input[name="${questionName}"]:checked`);
+                
+                // إذا كان هناك اختيار وتمت مطابقة الإجابة الصحيحة
+                if (selectedOption && selectedOption.value === correctAnswers[questionName]) {
+                    score++;
+                }
+            }
+
+            const scoreDisplay = document.getElementById('score-display');
+            const percentage = ((score / totalQuestions) * 100).toFixed(1);
+
+            scoreDisplay.innerHTML = `نتيجة الاختبار: **${score} / ${totalQuestions}** (${percentage}%)`;
+
+            // رسالة تشجيعية
+            if (score / totalQuestions >= 0.8) {
+                scoreDisplay.innerHTML += `<br><span style="color: #155724;">مستوى ممتاز! استمر في التفوق. 🌟</span>`;
+            } else if (score / totalQuestions >= 0.5) {
+                scoreDisplay.innerHTML += `<br><span style="color: #004085;">مستوى جيد! يمكنك المراجعة لتحقيق نتيجة أفضل. 👍</span>`;
+            } else {
+                scoreDisplay.innerHTML += `<br><span style="color: #dc3545;">تحتاج إلى المزيد من المراجعة. عاود المحاولة! 📖</span>`;
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محتوى دروس الجغرافيا الطبيعية</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <style>
+        /* إضافة تنسيقات للمحتوى المحدد في هذه الصفحة */
+        .lessons-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* تصميم شبكي مرن */
+            gap: 30px; /* مسافة بين البطاقات */
+            margin-top: 30px;
+        }
+
+        .lesson-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-right: 6px solid var(--primary-color); /* شريط جانبي أزرق */
+        }
+
+        .lesson-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .lesson-card h3 {
+            color: var(--secondary-color);
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 5px;
+        }
+
+        .lesson-card p {
+            font-size: 1em;
+            color: #555;
+            margin-bottom: 20px;
+            height: 70px; /* تحديد ارتفاع للوصف لتوحيد شكل البطاقات */
+            overflow: hidden; /* إخفاء النص الزائد */
+        }
+
+        .lesson-card .details-button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .lesson-card .details-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>الجغرافيا الطبيعية للعالم</h1>
+        <img src="Images/logo.jpeg" alt="Logo" class="logo"> 
+        <nav>
+            <ul>
+                <li><a href="index.html">الصفحة الرئيسية</a></li>
+                <li><a href="lessons.html" class="active">المحتوى التعليمي</a></li>
+                <li><a href="about.html">أعرف عنا</a></li>
+                <li><a href="connectus.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-section">
+        <h2>📚 محتوى مادة الجغرافيا الطبيعية للعالم</h2>
+        <p>اختر الدرس الذي ترغب في دراسته من البطاقات التالية. كل درس يحتوي على شرح مفصل، خرائط تفاعلية، وفيديوهات تعليمية.</p>
+
+        <div class="lessons-container">
+            
+            <div class="lesson-card">
+                <h3>الدرس الأول: تضاريس العالم والقارات 🗺️</h3>
+                <p>دراسة الأشكال الرئيسية لسطح الأرض من جبال وهضاب وسهول في قارات العالم المختلفة، والتعرف على أكبر السلاسل الجبلية وأهم الهضاب.</p>
+                <a href="lesson1.html" class="details-button">ابدأ الدرس الآن</a>
+                <br>
+                <a href="goales1.html" class="details-button">التعرف على أهداف الدرس</a>
+                <br>
+                <a href="quiz1.html" class="details-button">اختبر نفسك بعد الدرس</a>
+            </div>
+
+            <div class="lesson-card">
+                <h3>الدرس الثاني: الأقاليم المناخية والنباتية ☀️</h3>
+                <p>التعرف على العوامل المؤثرة في المناخ وتصنيف الأقاليم المناخية الرئيسية حول العالم، ودراسة أنواع النبات الطبيعي المرتبطة بهذه الأقاليم.</p>
+                <a href="lesson2.html" class="details-button">ابدأ الدرس الآن</a>
+                <br>
+                <a href="goales2.html" class="details-button">التعرف على أهداف الدرس</a>
+                <br>
+                <a href="quiz2.html" class="details-button">اختبر نفسك بعد الدرس</a>
+            </div>
+
+            <div class="lesson-card">
+                <h3>الدرس الثالث: توزيع وخصائص السكان في العالم 🧑‍🤝‍🧑</h3>
+                <p>تحليل العوامل الطبيعية والبشرية التي تؤثر في توزيع السكان، ودراسة الخصائص الديموغرافية لسكان العالم وأنماط حياتهم.</p>
+                <a href="lesson3.html" class="details-button">ابدأ الدرس الآن</a>
+                <br>
+                <a href="goales3.html" class="details-button">التعرف على أهداف الدرس</a>
+                <br>
+                <a href="quiz3.html" class="details-button">اختبر نفسك بعد الدرس</a>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

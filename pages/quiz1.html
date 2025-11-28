@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار الدرس الأول: جغرافية العالم الطبيعية</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <style>
+        /* تنسيق قسم الاختبار بالكامل */
+        .quiz-container {
+            padding: 30px;
+            background-color: #f0f8ff; /* خلفية فاتحة ومريحة */
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* تنسيق بطاقة السؤال الفردية */
+        .question-card {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            border-right: 6px solid var(--primary-color, #007BFF);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .question-card:hover {
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* تنسيق عنوان السؤال (H3) */
+        .question-card h3 {
+            color: var(--secondary-color, #28a745);
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px dashed #ccc;
+        }
+
+        /* منطقة الإجابة (لإظهار الإجابة الصحيحة) */
+        .answer-area {
+            margin-top: 15px;
+            padding: 15px;
+            border-radius: 8px;
+            background-color: #e2f0d9; /* خلفية خضراء فاتحة للإجابة */
+            border-left: 5px solid var(--secondary-color, #28a745);
+            display: none; /* 📌 يتم إخفاؤها مبدئياً وتظهر بـ JavaScript */
+        }
+        
+        .answer-area strong {
+            color: #1e7e34;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* زر عرض الإجابة */
+        .show-answer-btn {
+            background-color: #ffc107; /* لون أصفر للفت الانتباه */
+            color: #343a40;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .show-answer-btn:hover {
+            background-color: #e0a800;
+        }
+        
+        /* تنسيق خانات الإدخال في السؤال الأول */
+        .input-group {
+            margin-bottom: 10px;
+        }
+        
+        .input-group label {
+            display: inline-block;
+            width: 250px;
+            font-weight: 500;
+        }
+        
+        .input-group input {
+            padding: 8px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            width: 150px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>الجغرافيا الطبيعية للعالم</h1>
+        <img src="Images/logo.jpeg" alt="Logo" class="logo"> 
+        <nav>
+            <ul>
+                <li><a href="index.html">الصفحة الرئيسية</a></li>
+                <li><a href="lessons.html">المحتوى التعليمي</a></li>
+                <li><a href="about.html">أعرف عنا</a></li>
+                <li><a href="connectus.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-section">
+        <h2>اختبار تقييمي قصير للدرس الأول 📝</h2>
+        <p>اختبر معلوماتك حول الموقع والمساحة وتوزيع القارات. اضغط على "إظهار الإجابة" بعد محاولة الإجابة.</p>
+        
+        <div class="quiz-container">
+            
+            <div class="question-card" id="q1">
+                <h3>السؤال الأول: مساحة اليابسة والماء 🌊</h3>
+                <p>تبلغ المساحة الكلية للكرة الأرضية 510 مليون كم². ما هي النسبة التي تمثلها اليابسة (القارات) والنسبة التي تمثلها المحيطات والبحار؟</p>
+                
+                <div class="input-group">
+                    <label>نسبة المحيطات والبحار:</label>
+                    <input type="text" placeholder="اكتب النسبة المئوية هنا">
+                </div>
+                <div class="input-group">
+                    <label>نسبة اليابسة (القارات):</label>
+                    <input type="text" placeholder="اكتب النسبة المئوية هنا">
+                </div>
+                
+                <button class="show-answer-btn" onclick="toggleAnswer('a1')">إظهار الإجابة</button>
+                <div class="answer-area" id="a1">
+                    <strong>الإجابة الصحيحة:</strong>
+                    <ul>
+                        <li>نسبة المحيطات والبحار: 70.7%.</li>
+                        <li>نسبة اليابسة (القارات): 29.3%.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="question-card" id="q2">
+                <h3>السؤال الثاني: تعريف "الدول الجزرية" 🏝️</h3>
+                <p>عرّف المصطلح الجغرافي "الدول الجزرية" كما ورد في المصدر.</p>
+                
+                <textarea rows="3" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;" placeholder="اكتب تعريفك هنا..."></textarea>
+                
+                <button class="show-answer-btn" onclick="toggleAnswer('a2')">إظهار الإجابة</button>
+                <div class="answer-area" id="a2">
+                    <strong>الإجابة الصحيحة:</strong>
+                    <p>الدول الجزرية هي الدول التي تتكون من جزيرة أو أكثر، أو قد تكون جزءًا من جزيرة.</p>
+                </div>
+            </div>
+            
+            <div class="question-card" id="q3">
+                <h3>السؤال الثالث: الامتداد الفلكي 📐</h3>
+                <p>ما هو الامتداد الفلكي لقارة أمريكا الشمالية من حيث دوائر العرض؟</p>
+                
+                <input type="text" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;" placeholder="مثال: من دائرة عرض X حتى Y">
+                
+                <button class="show-answer-btn" onclick="toggleAnswer('a3')">إظهار الإجابة</button>
+                <div class="answer-area" id="a3">
+                    <strong>الإجابة الصحيحة:</strong>
+                    <p>تمتد قارة أمريكا الشمالية من دائرة عرض 7° شمالًا حتى 83° شمالًا.</p>
+                </div>
+            </div>
+
+            <div class="question-card" id="q4">
+                <h3>السؤال الرابع: خصائص سواحل أوروبا ⚓</h3>
+                <p>تتميز سواحل قارة أوروبا بخصائص جغرافية ساعدت على إنشاء الموانئ. ما هي هذه الخصائص؟</p>
+                
+                <input type="text" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;" placeholder="اكتب الخصائص هنا...">
+                
+                <button class="show-answer-btn" onclick="toggleAnswer('a4')">إظهار الإجابة</button>
+                <div class="answer-area" id="a4">
+                    <strong>الإجابة الصحيحة:</strong>
+                    <p>تتميز سواحل قارة أوروبا بـ **التعرج وكثرة الجزر**.</p>
+                </div>
+            </div>
+            
+            <div class="question-card" id="q5">
+                <h3>السؤال الخامس: الحدود الفاصلة ⛰️</h3>
+                <p>تنفصل قارة آسيا عن قارة إفريقيا بواسطة ____، بينما تنفصل عن قارة أوروبا بواسطة ____. املأ الفراغات.</p>
+                
+                <div class="input-group">
+                    <label>الفاصل بين آسيا وإفريقيا:</label>
+                    <input type="text" placeholder="اسم المسطح المائي">
+                </div>
+                <div class="input-group">
+                    <label>الفاصل بين آسيا وأوروبا:</label>
+                    <input type="text" placeholder="اسم السلسلة الجبلية">
+                </div>
+                
+                <button class="show-answer-btn" onclick="toggleAnswer('a5')">إظهار الإجابة</button>
+                <div class="answer-area" id="a5">
+                    <strong>الإجابة الصحيحة:</strong>
+                    <p>تنفصل قارة آسيا عن قارة إفريقيا بواسطة **البحر الأحمر ومضيق باب المندب**، بينما تنفصل عن قارة أوروبا بواسطة **جبال الأورال**.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <script>
+        function toggleAnswer(answerId) {
+            var answerDiv = document.getElementById(answerId);
+            if (answerDiv.style.display === 'block') {
+                answerDiv.style.display = 'none';
+            } else {
+                answerDiv.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
